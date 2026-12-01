@@ -3,3 +3,7 @@
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
+
+# Personal Variables
+*.tfvars
+!terraform.tfvars.example
