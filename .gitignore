@@ -1,0 +1,5 @@
+# Terraform cache and state
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
