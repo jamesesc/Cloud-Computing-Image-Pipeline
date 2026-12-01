@@ -1,0 +1,4 @@
+# Litteraly a .env version but for terraform
+
+# Set the name for your S3 bucket
+bucket_name = "some-name-for-your-bucket"

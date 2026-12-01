@@ -1,0 +1,9 @@
+# Terraform cache and state
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Personal Variables
+*.tfvars
+!terraform.tfvars.example
