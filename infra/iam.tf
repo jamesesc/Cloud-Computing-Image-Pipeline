@@ -6,7 +6,7 @@ resource "aws_iam_role" "lambda_role_iam_permission" {
 
   # The IAM policy in itself
   assume_role_policy = jsonencode({
-    version = "2012-10-17"
+    Version = "2012-10-17"
     Statement = [
       {
         Effect = "Allow"

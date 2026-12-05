@@ -3,6 +3,8 @@
 *.tfstate
 *.tfstate.*
 .terraform.lock.hcl
+infra/builds
+*.zip
 
 # Personal Variables
 *.tfvars
