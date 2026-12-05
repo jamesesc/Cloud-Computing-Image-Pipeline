@@ -42,8 +42,8 @@ resource "aws_lambda_function" "worker" {
   handler       = each.value.handler
 
   architectures = ["x86_64"]
-  memory_size   = 512
-  timeout       = 30
+  memory_size   = 3008
+  timeout       = 60
 
   filename         = data.archive_file.package.output_path
   source_code_hash = data.archive_file.package.output_base64sha256
