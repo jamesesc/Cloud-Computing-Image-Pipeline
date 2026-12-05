@@ -5,11 +5,11 @@ locals {
 
   # ALl possible stages we have
   stages = {
-    stage1 = "stage1.yourFunction"
-    stage2 = "stage2.yourFunction"
-    stage3 = "stage3.yourFunction"
-    stage4 = "stage4.yourFunction"
-    stage5 = "stage5.yourFunction"
+    stage1 = "stage1_handler.yourFunction"
+    stage2 = "stage2_handler.yourFunction"
+    stage3 = "stage3_handler.yourFunction"
+    stage4 = "stage4_handler.yourFunction"
+    stage5 = "stage5_handler.yourFunction"
   }
 
   # Merging the two seperate data together, so each claude has 5 stages 
@@ -53,6 +53,7 @@ resource "aws_lambda_function" "worker" {
       STAGE_NAME  = each.value.stage
       MODEL_NAME  = each.value.model
       BUCKET_NAME = aws_s3_bucket.my_s3_bucket.bucket
+      PYTHONPATH  = "/var/task/shared:/var/runtime"
     }
   }
 }
