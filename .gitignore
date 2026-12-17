@@ -9,3 +9,6 @@ infra/builds
 # Personal Variables
 *.tfvars
 !terraform.tfvars.example
+
+# ENV
+**/.env
